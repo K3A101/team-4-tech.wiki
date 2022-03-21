@@ -2,7 +2,7 @@
 
 ## Topics
 * [Marijn](topic-marijn)
-* [Michael]()
+* [Michael](topic-michael)
 * [naam]()
 * [naam]()
 * [naam]()
