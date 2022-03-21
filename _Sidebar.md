@@ -1,6 +1,6 @@
 # Inhoudsopgave
 
-## [Concept]()
+## Concept
 * [Idee]()
 * [Job Stories]()
 * [Requirement lijst]()
@@ -11,4 +11,14 @@
 * [Command Line]()
 * [Coding Principes]()
 * [Linters en Formatters]()
-* [Deployment]
+* [Deployment]()
+
+## Server side
+* [Templating engine]()
+* [Database structure]()
+
+## Client Side
+* [Componenten]()
+
+
+
