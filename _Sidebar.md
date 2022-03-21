@@ -1,0 +1,14 @@
+# Inhoudsopgave
+
+## [Concept]()
+* [Idee]()
+* [Job Stories]()
+* [Requirement lijst]()
+
+## Configuratie
+* [Version Control]()
+* [Text Editor]()
+* [Command Line]()
+* [Coding Principes]()
+* [Linters en Formatters]()
+* [Deployment]
