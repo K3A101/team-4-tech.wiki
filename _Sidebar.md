@@ -1,8 +1,8 @@
 # Inhoudsopgave
 
 ## Topics
-* [marijn](topic-marijn)
-* [naam]()
+* [Marijn](topic-marijn)
+* [Michael]()
 * [naam]()
 * [naam]()
 * [naam]()
