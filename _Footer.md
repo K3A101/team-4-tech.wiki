@@ -1,1 +1,1 @@
-Tech 3 | Team 4 | 
+Tech 3 | Team 4 
