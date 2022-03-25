@@ -14,7 +14,7 @@
 ## Wireframes
 
 ### Homepagina
-![Landen](https://github.com/K3A101/team-4-tech/blob/main/assets/Home.pnghttps://github.com/K3A101/team-4-tech/blob/main/assets/Home.png)
+![Landen](https://github.com/K3A101/team-4-tech/blob/main/assets/Home.png)
 
 ### Aanmeld en registreer formulieren
 ![Registreren](https://github.com/K3A101/team-4-tech/blob/main/assets/Registreren.png)
