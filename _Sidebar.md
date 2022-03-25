@@ -31,5 +31,5 @@
 
 ## Meta
 * [Logboek]()
-* [Bronnen]()
+* [Bronnen](https://github.com/K3A101/team-4-tech/wiki/Logboek)
 
