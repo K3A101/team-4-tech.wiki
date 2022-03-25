@@ -3,6 +3,11 @@ Dit is ons wiki voor het team project. In het documentatie gaan we het process b
 
 Er zijn verschiilende functionaliteiten in het prototype. Ten eerste kan de gebruiker per land informatie vinden over hoe het weer daar is en de valutra verschil tussen dat land en die van Nederland.  Bovendien kan de gebruiker favoriete landen opslaan in een lijst. Daarvoor moet de gebruiker wel een account hebben.
  
+
+![Homepagina van het Prototype]()
+
+
+## Metadata
 **Klas:** Tech 3
 
 **Team 4:**
@@ -11,3 +16,8 @@ Er zijn verschiilende functionaliteiten in het prototype. Ten eerste kan de gebr
 * Luc van der Heiden
 * Marijn de bruin
 * Sjoerd Reen
+
+**Vakken:**
+* Project Tech
+* Back end development
+* Font - End Development
