@@ -5,7 +5,7 @@ Er zijn verschiilende functionaliteiten in het prototype. Ten eerste kan de gebr
  
 **Klas:** Tech 3
 
-**Team 4: **
+**Team 4:**
 * Keïsha Alexander
 * Michael Wilhelm
 * Luc van der Heiden
