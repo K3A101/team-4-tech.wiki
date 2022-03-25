@@ -3,9 +3,9 @@
 ## Topics
 * [Marijn](topic-marijn)
 * [Michael](topic-michael)
-* [naam]()
-* [naam]()
-* [naam]()
+* [Luc]()
+* [Sjoerd]()
+* [Keïsha]()
 
 ## Concept
 * [Idee]()
@@ -27,5 +27,7 @@
 ## Client Side
 * [Componenten]()
 
-
+## Meta
+* [Logboek]()
+* [Bronnen]()
 
