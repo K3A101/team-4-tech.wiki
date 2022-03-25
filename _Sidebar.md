@@ -8,9 +8,11 @@
 * [Keïsha]()
 
 ## Concept
-* [Idee]()
+* [Ideegeneratie en Concept]()
 * [Job Stories](https://github.com/K3A101/team-4-tech/wiki/Job-Stories)
 * [Requirement lijst]()
+* [Interface]()
+* [Features]()
 
 ## Configuratie
 * [Version Control]()
