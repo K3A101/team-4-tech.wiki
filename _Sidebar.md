@@ -9,7 +9,7 @@
 
 ## Concept
 * [Idee]()
-* [Job Stories]()
+* [Job Stories](https://github.com/K3A101/team-4-tech/wiki/Job-Stories)
 * [Requirement lijst]()
 
 ## Configuratie
