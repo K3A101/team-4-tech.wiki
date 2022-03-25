@@ -8,7 +8,7 @@
 * [Keïsha]()
 
 ## Concept
-* [Ideegeneratie en Concept]()
+* [Ideegeneratie en Concept](https://github.com/K3A101/team-4-tech/wiki/Idee-generatie-en-Concept)
 * [Job Stories](https://github.com/K3A101/team-4-tech/wiki/Job-Stories)
 * [Requirement lijst]()
 * [Interface]()
