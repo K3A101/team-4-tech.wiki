@@ -6,10 +6,12 @@ Ik heb gekozen voor deze API omdat ze gebruik maken van de meeste currency rates
 <img width="180" alt="Schermafbeelding 2022-03-31 om 16 06 23" src="https://user-images.githubusercontent.com/90198801/161074545-8b39194b-1f60-45c3-8f14-a44e7f4a2891.png">
 
 ## Code API
-Eerst heb ik de data uit de API gefetched, hier had ik ook een key voor nodig die na een dag in mijn mail was gekomen na een goedkeuring. 
+Eerst heb ik de data uit de API gefetched, hier had ik ook een key voor nodig die na een dag in mijn mail was gekomen na een goedkeuring.
+ 
 <img width="686" alt="Schermafbeelding 2022-03-31 om 16 34 06" src="https://user-images.githubusercontent.com/90198801/161080544-0628cb1e-cab0-43c7-9f1e-f8819628ed38.png">
 
 Const nummer is voor het getal dat je zelf aan kan geven in de box. De enige rate die je zelf kan aangeven is EURO, als je een andere rate daarvoor zou willen gebruiken moet je een betaalde versie hebben. 
+
 <img width="454" alt="Schermafbeelding 2022-03-31 om 16 38 18" src="https://user-images.githubusercontent.com/90198801/161081555-70237f31-2716-447e-be43-f357859289ee.png">
 
 
