@@ -3,8 +3,8 @@
 ## Topics
 * [Marijn](https://github.com/K3A101/team-4-tech/wiki/Topic-Marijn)
 * [Michael](https://github.com/K3A101/team-4-tech/wiki/Topic-Michael)
-* [Luc]()
-* [Sjoerd]()
+* [Luc](https://github.com/K3A101/team-4-tech/wiki/Topic-Luc)
+* [Sjoerd](https://github.com/K3A101/team-4-tech/wiki/Topic-Sjoerd)
 * [Keïsha](https://github.com/K3A101/team-4-tech/wiki/Topic---Keisha)
 
 ## Concept
