@@ -27,7 +27,7 @@ Het prototype van Sjoerd was het beste en die voldoet aan al de criterias. Maar 
 
 Hier is de [documentatie](https://github.com/MichaelWilhelm1/Tech-Blok) naar het individuele opdracht van michael. Het individuele opdracht ging over een matching applicatie waar gebruikers vakantiebestemmingen  kunnen vinden en deze toevoegen in een lijst. Daarmee kunnen de gebruiker hun vakantie alvast plannen plannen. Michael heeft een filter functie uitgewerkt, waar je per regio en taal de landen kunnen filtreren. 
 
-### Functionaliteiten in het individuele opdracht
+### Functionaliteiten in het individuele opdracht waren:
 In het concept waar er al verschillende functionaliteiten toegevoegd zoals:
 - Filter functie op basis van regio en taal
 - Landen toevoegen in een lijst
@@ -44,6 +44,7 @@ Om het prototype compleet te maken hebben we meer features toegevoegd zoals:
 - Een **detail pagina per land** om meer informatie te krijgen van die bepaalde land zoals de weer en valutawissel.
 - **Currency Api**: Api waar je de valutawissel kan meten per land
 - **Weather Ap**i: API die geeft wat het weer op dit moment is in dat land.
+
 
 ### Van reisplanner naar ...
 Wij hebben de naam verandert naar... omdat het meer als een website die informatie biedt over landen. 
