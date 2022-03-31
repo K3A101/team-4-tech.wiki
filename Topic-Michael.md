@@ -1,1 +1,1 @@
-# #11 - Use Mongoose to object model your database
+# Minify en Bundle met behulp van Gulp
