@@ -6,3 +6,7 @@ Passport is een authenticatie middleware wat gebruikt kan worden in Node.js proj
 
 ### Packages
 Voor het gebruik van passport moeten eerst enkele packages geïnstalleerd worden via npm install. `npm install passport passport-local`. Hiermee installeer je de twee benodigde packages: "passport" en "passport-local". Nu moeten we deze packages natuurlijk requiren, dit doen we door te schrijven `const passport = require('passport');`. Onze passport-local strategie maken we in dit geval aan in een los JavaScript bestand om onze app.js bestand wat overzichtelijker te houden. Hier schrijven we `const LocalStrat = require('passport-local');`.
+
+### Opzet passport
+In het passport.js bestand maken we een functie aan genaamd `initialize`. Hierin gaan we de gebruiker verifiëren. We selecteren de user eerst gebruik te maken van `getUserByEmail(email)`. Hier checken we of er überhaupt een gebruiker bestaat met deze email. Als dit niet zo is kunnen we via passport ook gelijk een bericht teruggeven, in dit geval bijvoorbeeld: "Er bestaat geen account met dit emailadres". Daarna vergelijken we het wachtwoord wat de gebruiker heeft ingevuld met het wachtwoord dat gekoppeld is aan de gebruiker. Dan exporteren we deze functie: `module.exports = initialize;`. 
+
