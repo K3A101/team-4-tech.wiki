@@ -14,7 +14,8 @@ Const nummer is voor het getal dat je zelf aan kan geven in de box. De enige rat
 
 <img width="454" alt="Schermafbeelding 2022-03-31 om 16 38 18" src="https://user-images.githubusercontent.com/90198801/161081555-70237f31-2716-447e-be43-f357859289ee.png">
 
-In de tweede box wordt de currency rate van het land waarop je klikt aangegeven. Deze wordt uit de API van REST Countries gehaald zodat de API rate Currencies weet welke waarde wordt gebruikt. Onderaan de pagina wordt tussen een <p> de rate aangegeven met: ><%= data.currencies[0].code %>
+In de tweede box wordt de currency rate van het land waarop je klikt aangegeven. Deze wordt uit de API van REST Countries gehaald zodat de API rate Currencies weet welke waarde wordt gebruikt. Onderaan de pagina wordt tussen een p element de rate aangegeven met: <%= data.currencies[0].code %>. 
+Hierdoor weet de API welke rate er wordt aangegeven.
 
 <img width="515" alt="Schermafbeelding 2022-03-31 om 17 03 47" src="https://user-images.githubusercontent.com/90198801/161087335-138c0df1-8efa-42d5-9d6b-b376534c1892.png">
 
