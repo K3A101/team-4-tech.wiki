@@ -8,6 +8,10 @@ Ik heb gekozen voor deze API omdat ze gebruik maken van de meeste currency rates
 ## Code API
 
 
+<img width="507" alt="Schermafbeelding 2022-03-31 om 16 13 16" src="https://user-images.githubusercontent.com/90198801/161075973-a23ed32d-908e-46e1-a716-16f2ad5829ec.png">
+
+<img width="691" alt="Schermafbeelding 2022-03-31 om 16 15 05" src="https://user-images.githubusercontent.com/90198801/161076389-20df1ece-5055-4f0c-9e1c-2ac65cbb6bb2.png">
+
 
 
 
