@@ -1,1 +1,3 @@
-# Minify en Bundle met behulp van Gulp
+# #2 - Minify assets that get send to the client
+
+# #5 - Bundlers
