@@ -1,4 +1,3 @@
-# Working on proper error handling 
 # Back end Topic: Error Handling 
 
 Onderzocht door: Keïsha Alexander.
