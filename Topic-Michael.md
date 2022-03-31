@@ -20,8 +20,9 @@ Hierdoor weet de API welke currency er gebruikt wordt in dat land.
 
 <img width="515" alt="Schermafbeelding 2022-03-31 om 17 03 47" src="https://user-images.githubusercontent.com/90198801/161087335-138c0df1-8efa-42d5-9d6b-b376534c1892.png">
 
+In de functie haal ik dus de CountryCode op die je via REST Countries aan hebt gegeven. Hierdoor weet de Currency API naar welke code hij moet kijken en haalt daar de Rate uit op. In de functie kan je bij nummer zelf aangeven hoeveel euro je hebt. Hier wordt weer een keer som mee gedaan bij de rate van het aangegeven CountryCode. 
 
-
+<img width="555" alt="Schermafbeelding 2022-03-31 om 17 19 03" src="https://user-images.githubusercontent.com/90198801/161090615-f4e08db7-c136-4e05-bfb3-7568ee3e1d4a.png">
 
 
 # #2 - Minify assets that get send to the client
