@@ -1,4 +1,3 @@
-# Idee generatie
 # Ideegeneratie
 
 ## Inhoudsopgave
