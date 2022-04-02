@@ -7,7 +7,7 @@ De registratie pagina is opgebouwd uit een simpel formulier waarin de bezoeker z
 
 ![user-in-database](https://user-images.githubusercontent.com/26922676/161383367-1f1b66fb-f4e5-4f65-9cda-8815b04174ae.png)
 
-Het wachtwoord van de gebruiker wordt gehashed door middel van bcryptjs. 
+De database die we gebruiken bij dit project is MongoDB, daarnaast gebruiken we ook Mongoose zodat we een schema van de user hebben. Het wachtwoord van de gebruiker wordt gehashed door middel van bcryptjs. 
 
 # Landen 
 
