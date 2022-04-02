@@ -1,12 +1,5 @@
 # Inhoudsopgave
 
-## Topics en Fucnctionaliteiten
-* [Marijn](https://github.com/K3A101/team-4-tech/wiki/Topic-Marijn)
-* [Michael](https://github.com/K3A101/team-4-tech/wiki/Topic-Michael)
-* [Luc](https://github.com/K3A101/team-4-tech/wiki/Topic-Luc)
-* [Sjoerd](https://github.com/K3A101/team-4-tech/wiki/Sjoerd)
-* [Keïsha](https://github.com/K3A101/team-4-tech/wiki/Topic---Keisha)
-
 ## Concept
 * [Ideegeneratie en Concept](https://github.com/K3A101/team-4-tech/wiki/Idee-generatie-en-Concept)
 * [Job Stories](https://github.com/K3A101/team-4-tech/wiki/Job-Stories)
@@ -14,8 +7,18 @@
 * [Interface](https://github.com/K3A101/team-4-tech/wiki/Interface)
 * [Features]()
 
-## Team Richtlijn
-* [Strategie]()
+
+## Topics en Fucnctionaliteiten
+* [Marijn](https://github.com/K3A101/team-4-tech/wiki/Topic-Marijn)
+* [Michael](https://github.com/K3A101/team-4-tech/wiki/Topic-Michael)
+* [Luc](https://github.com/K3A101/team-4-tech/wiki/Topic-Luc)
+* [Sjoerd](https://github.com/K3A101/team-4-tech/wiki/Sjoerd)
+* [Keïsha](https://github.com/K3A101/team-4-tech/wiki/Topic---Keisha)
+
+
+
+## Team Richtlijnen
+* [Strategie](https://github.com/K3A101/team-4-tech/wiki/Strategie)
 
 
 ## Server side
