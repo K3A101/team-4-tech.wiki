@@ -11,25 +11,16 @@ Nu we all benodigdheden hebben om de API te gebruiken gaan we de code in duiken:
 
 Hieronder is de functie te zien waarmee ik de data uit de API fetch. Ik doe dit dmv async await. Omdat ik de naam van een land nodig heb, haal ik de innerText uit de h1 van de pagina. Deze stuur ik mee met de fetch. Wanneer de data binnengehaald is en omgezet is naar json wordt er een nieuwe functie aangeroepen.
 
-`
-  const fetchWeather = async () => {
-    const countryName = document.getElementById('country-name').innerText
-    const url = "https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/${countryName}?unitGroup=metric&key=T34UCHC8WQQH83SAKKUC7CLRC&contentType=json";
-
-    const response = await fetch(url);
-    const data = await response.json();
-
-    setWeatherData(data)
-  }
-`
+<img width="1218" alt="Schermafbeelding 2022-04-02 om 14 26 38" src="https://user-images.githubusercontent.com/55760122/161383243-2738bcdf-7e62-4f44-8359-21a3a3389dee.png">
 
 Hierna wordt er een nieuwe functie aangeroepen. In de opgehaalde data staat per dag de weersverwachting van dat land. In deze functie ga ik per dag de data tonen. Ik creëer dus per dag een container met een titel, afbeelding en 2 paragraafjes. Deze gecreëerde elementen append ik in een article en al deze articles append ik in een overkoepelende container.
 
-`
-  const setWeatherData = (data) => {
+`  
+const setWeatherData = (data) => { <br>
     const container = document.getElementById('weather-data');
 
     data.days.forEach((day) => {
+      console.log(day);
       const dayContainer = document.createElement('article');
 
       const date = document.createElement('h4');
@@ -52,8 +43,6 @@ Hierna wordt er een nieuwe functie aangeroepen. In de opgehaalde data staat per 
     });
   };
 `
-
-
 
 ## Back-end topic - Headless CMS
 <img width="900" alt="Schermafbeelding 2022-03-31 om 16 25 20" src="https://user-images.githubusercontent.com/55760122/161079911-3d8d0562-84e1-49f7-9edd-d6014c923168.png">
