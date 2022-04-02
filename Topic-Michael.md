@@ -30,9 +30,10 @@ Het minifyen van code doe je zodat het laden van een site minder lang duurt. Je 
 
 Zelf heb ik ervoor gekozen om Gulp te gebruiken. Om gulp te kunnen gebruiken moet je eerst een paar stappen doorlopen. 
 Het is belangrijk dat de volgende packages in je package.json onder de devDependencies vallen:
-> Gulp - NPM install --save-dev gulp
-> Gulp - NPM install --save-dev gulp
-> Gulp - NPM install --save-dev gulp
-> Gulp - NPM install --save-dev gulp
+> Gulp - NPM install --save-dev gulp: om gebruik te maken van Gulp.
+> Gulp-cli - NPM install --save-dev gulp-cli: om gebruik te maken van Gulp in de command line interface.
+> Gulp-clean-css - NPM install --save-dev gulp-clean-css: om css te minifyen.
+> Gulp-concat - NPM install --save-dev gulp-concat: om alle css of alle js bestanden de bundlen.
+> Gulp-uglify - NPM install --save-dev gulp-uglify: om js te uglifyen.
 
 # #5 - Bundlers
