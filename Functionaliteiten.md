@@ -12,7 +12,7 @@ De database die we gebruiken bij dit project is MongoDB, daarnaast gebruiken we 
 Bij het opslaan van de user in de database wordt het wachtwoord van de gebruiker gehashed door middel van bcryptjs. Dit houdt in dat het wachtwoord door een algoritme wordt omgezet in een lange ingewikkelde code waardoor het vrijwel onmogelijk is het originele wachtwoord te achterhalen. Dit is om te voorkomen dat de wachtwoorden van accounts makkelijk gehacked kunnen worden. 
 
 # Landen 
-Deze pagina geeft een overzicht van alle landen. De gebruiker kan hier door de lijst met landen scrollen om een specifiek land te vinden. 
+Deze pagina geeft een overzicht van alle landen. De gebruiker kan hier door de lijst met landen scrollen om een specifiek land te vinden. Al deze landen en de bijbehorende informatie worden opgehaald uit een API.
 
 ![landen-pagina](https://user-images.githubusercontent.com/26922676/161400037-d0e6b0af-201e-4148-8c37-4af808872e64.png)
 
