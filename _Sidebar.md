@@ -1,6 +1,6 @@
 # Inhoudsopgave
 
-## Topics
+## Topics en Fucnctionaliteiten
 * [Marijn](https://github.com/K3A101/team-4-tech/wiki/Topic-Marijn)
 * [Michael](https://github.com/K3A101/team-4-tech/wiki/Topic-Michael)
 * [Luc](https://github.com/K3A101/team-4-tech/wiki/Topic-Luc)
