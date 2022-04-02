@@ -14,13 +14,9 @@
 * [Interface](https://github.com/K3A101/team-4-tech/wiki/Interface)
 * [Features]()
 
-## Configuratie
-* [Version Control]()
-* [Text Editor]()
-* [Command Line]()
-* [Coding Principes]()
-* [Linters en Formatters]()
-* [Deployment]()
+## Team git Strategie
+* [Strategie]()
+
 
 ## Server side
 * [Templating engine]()
