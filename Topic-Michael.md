@@ -26,5 +26,6 @@ In de functie haal ik dus de CountryCode op die je via REST Countries aan hebt g
 
 
 # #2 - Minify assets that get send to the client
+Het minifyen van code doe je zodat het laden van een site minder lang duurt. Je maakt de code korter door onnodige regels en spaties uit de code te halen. Er zijn verschillende Minify(uglify voor JS) tools die je kan gebruiken. 
 
 # #5 - Bundlers
