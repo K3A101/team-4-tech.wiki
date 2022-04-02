@@ -28,4 +28,11 @@ In de functie haal ik dus de CountryCode op die je via REST Countries aan hebt g
 # #2 - Minify assets that get send to the client
 Het minifyen van code doe je zodat het laden van een site minder lang duurt. Je maakt de code korter door onnodige regels en spaties uit de code te halen. Er zijn verschillende Minify(uglify voor JS) tools die je kan gebruiken. Een paar voorbeelden van populaire tools zijn Grunt, Gulp, Parcel en Babel. Ook zou je een website kunnen gebruik genaamd minifier.org, [Kijk hier](https://www.minifier.org). Op deze site kan je jouw CSS of JS code plakken en dan wordt het automatisch verkleind. 
 
+Zelf heb ik ervoor gekozen om Gulp te gebruiken. Om gulp te kunnen gebruiken moet je eerst een paar stappen doorlopen. 
+Het is belangrijk dat de volgende packages in je package.json onder de devDependencies vallen:
+> Gulp - NPM install --save-dev gulp
+> Gulp - NPM install --save-dev gulp
+> Gulp - NPM install --save-dev gulp
+> Gulp - NPM install --save-dev gulp
+
 # #5 - Bundlers
