@@ -1,8 +1,8 @@
 # Ideegeneratie
 
 ## Inhoudsopgave
-- [Brainstormen]()
-- [Concept]()
+- [Brainstormen](https://github.com/K3A101/team-4-tech/wiki/Idee-generatie-en-Concept#brainstormen)
+- [Concept](https://github.com/K3A101/team-4-tech/wiki/Idee-generatie-en-Concept#gekozen-concept-reisplanner)
 
 # Brainstormen
 In de eerste week gingen wij brainstormen over het ons prototype. Maar daarvoor hebben we een aantal dingen voorbereid, om de samenwerking makkelijker te maken. Ten eerste hebben we naar elkaar individueel concept analyseren.  Wij hebben daarvoor drie eisen gebruikt:
