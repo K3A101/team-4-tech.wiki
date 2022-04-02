@@ -64,12 +64,13 @@ Wat we hebben besproken:
 - Bundler onderzoeken om css te minifyen
 
 ### Sjoerd
-- Weather API onderzoeken en in het project geimplemteerd
+- Weather API onderzoeken en in het project geimplementeerd
 - Introductiepagina gemaakt en iets.... geimplementeerd 
 - Backend Topic:
 
 ### Luc
-- Het registreer en log in functie gewerkt en in het prototype toegevoegd.
+- De registreer en login functie uitgewerkt en in het project toegevoegd
+- Passport authenticatie toegevoegd aan de login functie
 
 ### Keïsha
 - Job stories en requirements gemaakt
