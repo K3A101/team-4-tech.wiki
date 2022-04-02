@@ -12,6 +12,19 @@ De database die we gebruiken bij dit project is MongoDB, daarnaast gebruiken we 
 Bij het opslaan van de user in de database wordt het wachtwoord van de gebruiker gehashed door middel van bcryptjs. Dit houdt in dat het wachtwoord door een algoritme wordt omgezet in een lange ingewikkelde code waardoor het vrijwel onmogelijk is het originele wachtwoord te achterhalen. Dit is om te voorkomen dat de wachtwoorden van accounts makkelijk gehacked kunnen worden. 
 
 # Landen 
+Deze pagina geeft een overzicht van alle landen. De gebruiker kan hier door de lijst met landen scrollen om een specifiek land te vinden. 
+
+![landen-pagina](https://user-images.githubusercontent.com/26922676/161400037-d0e6b0af-201e-4148-8c37-4af808872e64.png)
+
+Om het makkelijker te maken voor de gebruiker om bepaalde landen te vinden heeft deze pagina ook nog extra functionaliteiten. Allereerst kan de gebruiker zoeken naar een land door te typen in de zoekbalk. De resultaten van de zoekopdracht updaten continu, dus tijdens het typen worden de resultaten al gefilterd. 
+
+![zoekfunctie](https://user-images.githubusercontent.com/26922676/161400167-44aa8fef-cac9-447e-a93b-e17a11505069.png)
+
+Daarnaast kan de gebruiker ook filteren. Er kan gefilterd worden op regio of op taal. Zo kan een gebruiker bijvoorbeeld alleen maar landen waar Engels de hoofdtaal is laten zien. 
+
+De gebruiker kan een land dat zij interessant vinden toevoegen aan hun favorieten door op de groene knop te klikken. Om dit te doen moeten ze wel ingelogd zijn, aangezien dit land dus aan hun account gekoppeld moet worden. Deze informatie wordt opgeslagen in de database, dus als de gebruiker uitlogt en de volgende dag weer terugkomt zullen dezelfde landen nog steeds in hun favorieten staan. 
+
+De gebruiker kan ook op een land klikken om de detailpagina van dit land te openen. Hierin krijgen zij meer informatie te zien over het land waarop zij hebben geklikt. Ze zien hier de standaard informatie van een land zoals de naam van het land, de hoofdstad en de taal die er gesproken wordt. Daarnaast laten we via een weather API de weersvoorspelling voor de komende dagen zien. Ook maken we gebruik van een currency API waardoor de gebruiker makkelijk en snel kan kijken wat de wisselkoers is tussen de euro en de valuta van desbetreffende land. 
 
 # Currency Api
 
