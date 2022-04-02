@@ -14,7 +14,7 @@
 * [Interface](https://github.com/K3A101/team-4-tech/wiki/Interface)
 * [Features]()
 
-## Team git Strategie
+## Team Richtlijn
 * [Strategie]()
 
 
