@@ -38,5 +38,5 @@ De gebruiker kan ook op een land klikken om de detailpagina van dit land te open
 # Weather Api
 
 # Matching functie 
-
+De website heeft ook een matching functie. Hier krijgt de gebruiker steeds een ander land te zien. De gebruiker kan dan kiezen of ze dit land leuk vinden en willen toevoegen aan hun favorieten lijst of dat ze niet geïnteresseerd zijn in het land en het willen afwijzen. 
 
