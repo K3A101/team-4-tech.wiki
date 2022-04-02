@@ -1,4 +1,5 @@
-# Registratie functie
+# Registratie & inlog functie
+## Registratie
 Bezoekers van de website kunnen een account registreren. Hiervoor hebben wij een registratie pagina toegevoegd. De bezoeker kiest vult hier zijn/haar voornaam, achternaam en emailadres in en kiest daarnaast een gebruikersnaam en een wachtwoord. Deze informatie wordt opgeslagen in de database zodat er later ingelogd kan worden op dit account.
 
 ![registratie-pagina](https://user-images.githubusercontent.com/26922676/161383099-c463e4d2-2b17-4f7f-8ac6-d36049db4cee.png)
@@ -9,7 +10,13 @@ De registratie pagina is opgebouwd uit een simpel formulier waarin de bezoeker z
 
 De database die we gebruiken bij dit project is MongoDB, daarnaast gebruiken we ook Mongoose zodat we een schema van de user hebben. Hier maken we dus een losse user.js bestand aan waarin we aangeven uit welke properties een user als het ware bestaat. We geven dus bijvoorbeeld aan dat er een voornaam is en dat deze van het type String moet zijn. Daarnaast kunnen we per property aangeven of deze unique moet zijn, bijvoorbeeld omdat we niet willen dat er twee accounts zijn met dezelfde gebruikersnaam. We kunnen ook aangeven of een property required is. 
 
-Bij het opslaan van de user in de database wordt het wachtwoord van de gebruiker gehashed door middel van bcryptjs. Dit houdt in dat het wachtwoord door een algoritme wordt omgezet in een lange ingewikkelde code waardoor het vrijwel onmogelijk is het originele wachtwoord te achterhalen. Dit is om te voorkomen dat de wachtwoorden van accounts makkelijk gehacked kunnen worden. 
+Bij het opslaan van de user in de database wordt het wachtwoord van de gebruiker gehashed door middel van bcryptjs. Dit houdt in dat het wachtwoord door een algoritme wordt omgezet in een lange ingewikkelde code waardoor het vrijwel onmogelijk is het originele wachtwoord te achterhalen. Dit is om te voorkomen dat de wachtwoorden van accounts makkelijk gehacked kunnen worden.
+
+## Login
+De login pagina bestaat ook uit een form, maar dit keer maar met twee invoervelden. Hier voert de gebruiker zijn emailadres en wachtwoord in. Eerst wordt er gekeken of er een user bestaat met dit emailadres. Als er een gebruiker is gevonden met dit emailadres wordt het ingevoerde wachtwoord vergeleken met het wachtwoord dat bij deze user hoort. Als deze overeen komen is de login succesvol en wordt de gebruiker automatisch doorgestuurd naar zijn/haar profielpagina.
+
+![login-pagina](https://user-images.githubusercontent.com/26922676/161401584-d6c97251-d71f-4aca-ba3d-5c25897a4304.png)
+
 
 # Landen 
 Deze pagina geeft een overzicht van alle landen. De gebruiker kan hier door de lijst met landen scrollen om een specifiek land te vinden. Al deze landen en de bijbehorende informatie worden opgehaald uit een API.
