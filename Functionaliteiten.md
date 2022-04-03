@@ -17,6 +17,8 @@ De login pagina bestaat ook uit een form, maar dit keer maar met twee invoerveld
 
 ![login-pagina](https://user-images.githubusercontent.com/26922676/161401584-d6c97251-d71f-4aca-ba3d-5c25897a4304.png)
 
+#Profielpagina
+Wanneer de gebruiker succesvol inlogt wordt hij/zij automatisch doorgestuurd naar de profielpagina. Hier ziet de gebruiker zijn/haar naam, email en gebruikersnaam. Deze pagina is beschermd en kan dus alleen gezien worden door een ingelogde gebruiker. Als een niet ingelogde gebruiker de profielpagina probeert te openen zal deze automatisch worden doorgestuurd naar de login pagina.
 
 # Landen 
 Deze pagina geeft een overzicht van alle landen. De gebruiker kan hier door de lijst met landen scrollen om een specifiek land te vinden. Al deze landen en de bijbehorende informatie worden opgehaald uit een API.
