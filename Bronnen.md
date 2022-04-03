@@ -11,3 +11,13 @@ Stylelint. (z.d.). Getting started | stylelint. Geraadpleegd op 28 maart 2022, v
 Andrew. (2012, 22 januari). Update an outdated branch against master in a git repo [Online forum post]. Stack Overflow. https://stackoverflow.com/questions/8965781/update-an-outdated-branch-against-master-in-a-git-repo
 
 Niraj, F. S. [ Full Stack Niraj]. (2021, 21 april). Validating incoming data express vlaidator - node authentication API part-6 [Video]. YouTube. https://www.youtube.com/watch?v=pCdPJwZyT-w&feature=youtu.be
+
+### Bundlers
+https://www.youtube.com/watch?v=DblzpCoPakw&t=141s
+https://gulpjs.com
+https://www.youtube.com/c/DevWorldInfo
+
+### Currency API
+https://exchangeratesapi.io
+https://www.youtube.com/watch?v=vBVJvKRmVRM
+https://www.youtube.com/watch?v=XN5elYWiSuw&t=1306s
