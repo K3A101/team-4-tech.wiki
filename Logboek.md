@@ -60,13 +60,13 @@ Wat we hebben besproken:
 
 ### Michael
 - Het Currency Api uitwerken en in project implementeren
-- Backend Topic: Use Mongoose to object Model your database
-- Bundler onderzoeken om css te minifyen
+- Backend Topic: Minify en Bundlers
+- Bundler onderzoeken en gebruiken
 
 ### Sjoerd
 - Weather API onderzoeken en in het project geimplementeerd
 - Introductiepagina gemaakt en iets.... geimplementeerd 
-- Backend Topic:
+- Backend Topic: headless cms
 
 ### Luc
 - De registreer en login functie uitgewerkt en in het project toegevoegd
