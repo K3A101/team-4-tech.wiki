@@ -14,10 +14,14 @@ Niraj, F. S. [ Full Stack Niraj]. (2021, 21 april). Validating incoming data 
 
 ### Bundlers
 https://www.youtube.com/watch?v=DblzpCoPakw&t=141s
+
 https://gulpjs.com
+
 https://www.youtube.com/c/DevWorldInfo
 
 ### Currency API
 https://exchangeratesapi.io
+
 https://www.youtube.com/watch?v=vBVJvKRmVRM
+
 https://www.youtube.com/watch?v=XN5elYWiSuw&t=1306s
