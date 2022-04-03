@@ -68,6 +68,7 @@ In de code minify ik de code eerst, daarna bundle ik het in 1 aparte file.
 <img width="401" alt="Schermafbeelding 2022-04-03 om 12 32 34" src="https://user-images.githubusercontent.com/90198801/161423402-4075c404-78e6-49ac-bf60-b5e0e0d9c435.png">
 
 De gebundelde files link ik in het bestand layout.ejs, deze is gekoppeld aan de routes waardoor ik het maar 1 keer hoef te koppelen in plaats van meerdere keren.
+
 <img width="401" alt="Schermafbeelding 2022-04-03 om 12 33 51" src="https://user-images.githubusercontent.com/90198801/161423439-b9400728-f1e3-44d0-a16c-2918e642fb9b.png">
 
  
