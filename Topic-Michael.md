@@ -48,4 +48,4 @@ In de gulpfile.js heb ik op de volgende manier de code geschreven om de css te m
 Wanneer je in een css of js bestand aan het werk ben kan je de CSS automatisch bij laten werken in het gebundelde bestand door in de terminal: gulp automatisch neer te zetten. Voor JS zet je gulp automatischJs neer. 
 
 # #5 - Bundlers
-Het 
+Er zijn een aantal populaire bundlers met allemaal hun eigen plus en min punten. 
