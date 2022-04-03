@@ -54,10 +54,6 @@ Wat we hebben besproken:
 
 ## Taken van iedereen van week 1:
 
-### Marijn 
-- Backend Topic: Send Registration e-mail with node mailer
-
-
 ### Michael
 - Het Currency Api uitwerken en in project implementeren
 - Backend Topic: Minify en Bundlers
