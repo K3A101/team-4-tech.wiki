@@ -42,7 +42,7 @@ We hebben gekozen voor deze API omdat ze gebruik maken van de meeste currency ra
 
 <img width="180" alt="Schermafbeelding 2022-03-31 om 16 06 23" src="https://user-images.githubusercontent.com/90198801/161074545-8b39194b-1f60-45c3-8f14-a44e7f4a2891.png">
 
-## Code API
+## Code currency API
 Eerst heb ik de data uit de API gefetched, hier had ik ook een key voor nodig die na een dag in mijn mail was gekomen na een goedkeuring.
  
 <img width="686" alt="Schermafbeelding 2022-03-31 om 16 34 06" src="https://user-images.githubusercontent.com/90198801/161080544-0628cb1e-cab0-43c7-9f1e-f8819628ed38.png">
