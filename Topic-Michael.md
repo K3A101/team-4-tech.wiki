@@ -49,3 +49,14 @@ Wanneer je in een css of js bestand aan het werk ben kan je de CSS automatisch b
 
 # #5 - Bundlers
 Er zijn een aantal populaire bundlers met allemaal hun eigen plus en min punten. Bundlers voegen bestanden samen in 1 bestand. Je kan al je CSS bestanden samenvoegen in 1 bestand en al jouw JS bestanden samenvoegen in 1 bestand. 
+
+Wanneer je veel JS bestanden hebt kan het onoverzichtelijk worden om deze files op volgorde te linken in je html bestand, daarom is het makkelijk om 1 bestand te kunnen linken. Bundlers zorgen er ook voor dat de pagina niet meerdere files hoeft te laden, dus bijvoorbeeld ipv 4 JS files wordt er 1 JS file ingeladen.
+
+Verschillende voorbeelden van bundlers zijn:
+> Browserify
+
+> Webpack
+
+> Parcel
+
+Zelf maak ik gebruik van Gulp omdat ik hiermee al bezig was voor het minifyen en uglifyen van de CSS en JS bestanden.
