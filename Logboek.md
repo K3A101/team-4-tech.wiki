@@ -88,9 +88,10 @@ Wat we hebben gedaan:
 
 
 ### Michael
-- Bundler onderzoeken\
+- Bundler onderzoeken
 - Gulp toegevoegd in project om de performance van de applicatie beter te maken
 - Mijn lijst pagina stijlen
+- Eigen Wiki pagina
 
 ### Sjoerd
 - App.js refactor
