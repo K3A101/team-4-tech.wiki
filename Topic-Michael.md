@@ -53,11 +53,11 @@ Er zijn een aantal populaire bundlers met allemaal hun eigen plus en min punten.
 Wanneer je veel JS bestanden hebt kan het onoverzichtelijk worden om deze files op volgorde te linken in je html bestand, daarom is het makkelijk om 1 bestand te kunnen linken. Bundlers zorgen er ook voor dat de pagina niet meerdere files hoeft te laden, dus bijvoorbeeld ipv 4 JS files wordt er 1 JS file ingeladen.
 
 Verschillende voorbeelden van bundlers zijn:
-> Browserify
+> Browserify [Kijk hier](https://browserify.org)
 
-> Webpack
+> Webpack [Kijk hier](https://webpack.js.org)
 
-> Parcel
+> Parcel [Kijk hier](https://parceljs.org)
 
 Ik had eerst Parcel geprobeerd, alleen werkte dit niet samen met EJS, ook niet als ik een extra package speciaal voor Parcel en EJS installeerde. Het moest met EJS werken omdat je vanuit een Entry Point aan de gang moest in Parcel.
 
