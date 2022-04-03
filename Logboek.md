@@ -100,9 +100,10 @@ Wat we hebben gedaan:
 - Backend topic in wiki gezet
 
 ### Luc
-- Het registreer en log in functie gewerkt en in het prototype toegevoegd.
+- Het registreer en log in functie uitgebreid met sessions (samen met Sjoerd).
 - Backend Topic gedocumenteerd 
-- Lnad detail Pagina stijlen 
+- Land detail Pagina stijlen 
+- Wiki pagina's aangevuld
 
 ### Keïsha
 - Backend-topic express validator onderzocht en geimplementeerd
