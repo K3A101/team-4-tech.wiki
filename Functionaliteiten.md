@@ -36,6 +36,30 @@ De gebruiker kan een land dat zij interessant vinden toevoegen aan hun favoriete
 De gebruiker kan ook op een land klikken om de detailpagina van dit land te openen. Hierin krijgen zij meer informatie te zien over het land waarop zij hebben geklikt. Ze zien hier de standaard informatie van een land zoals de naam van het land, de hoofdstad en de taal die er gesproken wordt. Daarnaast laten we via een weather API de weersvoorspelling voor de komende dagen zien. Ook maken we gebruik van een currency API waardoor de gebruiker makkelijk en snel kan kijken wat de wisselkoers is tussen de euro en de valuta van desbetreffende land. 
 
 # Currency Api
+We wilden graag meer informatie tonen voor de beschikbare landen. Dit hebben we gedaan met twee extra API's. Sjoerd heeft de Weather API neergezet en ik de Currency API. Hiervoor heb ik de API Exchange Rates gebruikt. Voor de site van de API: [Klik hier](https://exchangeratesapi.io)
+
+Ik heb gekozen voor deze API omdat ze gebruik maken van de meeste currency rates. Ik had Frankfurter API eerder ook werkend gekregen maar kwam er later achter dat er te weinig currency rates in stonden waardoor veel van onze landen niks te zien kregen. 
+
+<img width="180" alt="Schermafbeelding 2022-03-31 om 16 06 23" src="https://user-images.githubusercontent.com/90198801/161074545-8b39194b-1f60-45c3-8f14-a44e7f4a2891.png">
+
+## Code API
+Eerst heb ik de data uit de API gefetched, hier had ik ook een key voor nodig die na een dag in mijn mail was gekomen na een goedkeuring.
+ 
+<img width="686" alt="Schermafbeelding 2022-03-31 om 16 34 06" src="https://user-images.githubusercontent.com/90198801/161080544-0628cb1e-cab0-43c7-9f1e-f8819628ed38.png">
+
+Const nummer is voor het getal dat je zelf aan kan geven in de box. De enige rate die je zelf kan aangeven is EURO, als je een andere rate daarvoor zou willen gebruiken moet je een betaalde versie hebben. 
+
+<img width="454" alt="Schermafbeelding 2022-03-31 om 16 38 18" src="https://user-images.githubusercontent.com/90198801/161081555-70237f31-2716-447e-be43-f357859289ee.png">
+
+In de tweede box wordt de currency rate van het land waarop je klikt aangegeven. Deze wordt uit de API van REST Countries gehaald zodat de API rate Currencies weet welke waarde wordt gebruikt voor dat land. Doordat de codes van het land zelf niet in de Currency API staan moet je die code ophalen via REST Countries. En via die code kan je aangeven wat de Currency Code is waarmee je de rate daarvan weer uit de Currency API kan halen.
+Onderaan de pagina wordt tussen een p element de rate aangegeven met: <%= data.currencies[0].code %>. 
+Hierdoor weet de API welke currency er gebruikt wordt in dat land.
+
+<img width="515" alt="Schermafbeelding 2022-03-31 om 17 03 47" src="https://user-images.githubusercontent.com/90198801/161087335-138c0df1-8efa-42d5-9d6b-b376534c1892.png">
+
+In de functie haal ik dus de CountryCode op die je via REST Countries aan hebt gegeven. Hierdoor weet de Currency API naar welke code hij moet kijken en haalt daar de Rate uit op. In de functie kan je bij nummer zelf aangeven hoeveel euro je hebt. Hier wordt weer een keer som mee gedaan bij de rate van het aangegeven CountryCode. 
+
+<img width="555" alt="Schermafbeelding 2022-03-31 om 17 19 03" src="https://user-images.githubusercontent.com/90198801/161090615-f4e08db7-c136-4e05-bfb3-7568ee3e1d4a.png">
 
 # Weather Api
 
