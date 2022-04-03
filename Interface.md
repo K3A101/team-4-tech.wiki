@@ -37,3 +37,25 @@
 
 ## Applicatie Huisstijl
 ![Huisstijl](https://github.com/K3A101/team-4-tech/blob/main/assets/Huisstijl.png)
+---
+
+## Hoe het website eruit zoet
+### Homepagina
+
+### Landenpagina
+
+### Aanmeld en registreer formulieren
+![Registreren](https://github.com/K3A101/team-4-tech/blob/main/assets/Registreren.png)
+![Aanmelden](https://github.com/K3A101/team-4-tech/blob/main/assets/Startpagina.png)
+
+### Landen lijst
+![Mijn Lijst](https://github.com/K3A101/team-4-tech/blob/main/assets/Mijn%20lijst.png)
+
+### Profiel pagina
+![Profiel](https://github.com/K3A101/team-4-tech/blob/main/assets/profiel.png)
+
+### Land detailpagina
+![Land-detail pagina](https://github.com/K3A101/team-4-tech/blob/main/assets/wireflow.jpg)
+
+### Match me pagina
+
