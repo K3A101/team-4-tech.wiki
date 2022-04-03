@@ -3,8 +3,8 @@ Dit is ons wiki voor het team project. In het documentatie gaan we het process b
 
 Er zijn verschiilende functionaliteiten in het prototype. Ten eerste kan de gebruiker per land informatie vinden over hoe het weer daar is en de valutra verschil tussen dat land en die van Nederland.  Bovendien kan de gebruiker favoriete landen opslaan in een lijst. Daarvoor moet de gebruiker wel een account hebben.
  
+![introductie](https://user-images.githubusercontent.com/90068272/161424276-0a6a2d7a-573e-48bf-8bfd-1d4691e2078e.png)
 
-![Homepagina van het Prototype]()
 
 
 ## Metadata
@@ -14,7 +14,6 @@ Er zijn verschiilende functionaliteiten in het prototype. Ten eerste kan de gebr
 * Keïsha Alexander
 * Michael Wilhelm
 * Luc van der Heiden
-* Marijn de bruin
 * Sjoerd Reen
 
 **Vakken:**
