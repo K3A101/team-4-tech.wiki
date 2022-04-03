@@ -12,3 +12,5 @@ In het passport.js bestand maken we een functie aan genaamd `initialize`. Hierin
 
 Vervolgens maken we een nieuwe LocalStrategy aan waarin we aangeven wat we verwachten dat er wordt ingevuld in de twee login velden. In ons geval schrijven we `passport.use(new localStrat({ usernameField: 'email', passwordField: 'wachtwoord' }, authenticateUser))`. Zo geven we aan dat we in het eerste veld de email verwachten en in het tweede veld het wachtwoord. Uiteindelijk exporteren we deze gehele functie: `module.exports = initialize;`. 
 
+### Extra functionaliteiten passport
+Passport geeft ook de mogelijkheid om de gebruiker te laten inloggen via bijvoorbeeld Facebook of Google. Dit kan natuurlijk een handige feature zijn, vooral als je van plan bent een applicatie waarbij de sociale interactie tussen gebruikers een van de belangrijkste onderdelen is. Wij hebben dit echter niet gebruikt voor ons project omdat we dit als redelijk overbodig zagen en daarnaast ook wilden oefenen met het aanmaken, opslaan en onderhouden van eigen accounts.
