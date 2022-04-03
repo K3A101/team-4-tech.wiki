@@ -21,12 +21,6 @@
 * [Strategie](https://github.com/K3A101/team-4-tech/wiki/Strategie)
 
 
-## Server side
-* [Templating engine]()
-* [Database structure]()
-
-## Client Side
-* [Componenten]()
 
 ## Meta
 * [Logboek](https://github.com/K3A101/team-4-tech/wiki/Logboek)
