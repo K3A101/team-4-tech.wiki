@@ -62,6 +62,50 @@ In de functie haal ik dus de CountryCode op die je via REST Countries aan hebt g
 <img width="555" alt="Schermafbeelding 2022-03-31 om 17 19 03" src="https://user-images.githubusercontent.com/90198801/161090615-f4e08db7-c136-4e05-bfb3-7568ee3e1d4a.png">
 
 # Weather Api
+Wanneer we het hebben over vakantie informatie is het natuurlijk erg praktisch om de actuele weerinformatie te zien. Hier hebben we een externe API voor gevonden.
+
+Om de data van deze API te fetchen heb je twee dingen nodig: de naam van een land (engels) en een API key. Door gratis te registreren krijg je een API key die je mee kan sturen in de headers. Dan heb je nog de naam van het land nodig. In de applicatie van Michael zat al een API met 250+ landen, hierin staat veel informatie waaronder de engelse naam van het land. 
+
+API:
+https://www.visualcrossing.com/weather-data
+
+Nu we all benodigdheden hebben om de API te gebruiken gaan we de code in duiken:
+
+
+Hieronder is de functie te zien waarmee ik de data uit de API fetch. Ik doe dit dmv async await. Omdat ik de naam van een land nodig heb, haal ik de innerText uit de h1 van de pagina. Deze stuur ik mee met de fetch. Wanneer de data binnengehaald is en omgezet is naar json wordt er een nieuwe functie aangeroepen.
+
+<img width="1218" alt="Schermafbeelding 2022-04-02 om 14 26 38" src="https://user-images.githubusercontent.com/55760122/161383243-2738bcdf-7e62-4f44-8359-21a3a3389dee.png">
+
+Hierna wordt er een nieuwe functie aangeroepen. In de opgehaalde data staat per dag de weersverwachting van dat land. In deze functie ga ik per dag de data tonen. Ik creëer dus per dag een container met een titel, afbeelding en 2 paragraafjes. Deze gecreëerde elementen append ik in een article en al deze articles append ik in een overkoepelende container.
+
+`  
+const setWeatherData = (data) => { <br>
+    const container = document.getElementById('weather-data');
+
+    data.days.forEach((day) => {
+      console.log(day);
+      const dayContainer = document.createElement('article');
+
+      const date = document.createElement('h4');
+      date.innerText = day.datetime;
+      dayContainer.appendChild(date);
+
+      const img = document.createElement('img');
+      img.src = `/images/weather-icons/${day.icon}.png`;
+      dayContainer.appendChild(img);
+
+      const temp = document.createElement('p');
+      temp.innerText = `Tempratuur: ${day.temp}`;
+      dayContainer.appendChild(temp);
+
+      const wind = document.createElement('p');
+      wind.innerText = `Windsnelheid: ${day.windspeed} km/uur`;
+      dayContainer.appendChild(wind);
+
+      container.appendChild(dayContainer);
+    });
+  };
+`
 
 # Matching functie 
 De website heeft ook een matching functie. Hier krijgt de gebruiker steeds een ander land te zien. De gebruiker kan dan kiezen of ze dit land leuk vinden en willen toevoegen aan hun favorieten lijst of dat ze niet geïnteresseerd zijn in het land en het willen afwijzen. Op deze pagina krijgen ze van elk land ook weer alle informatie te zien zoals bijvoorbeeld het weer en de wisselkoers. Zo kan de gebruiker een goed overwogen beslissing maken.
