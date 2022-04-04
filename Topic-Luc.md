@@ -16,7 +16,7 @@ Vervolgens gebruiken we passport in onze app.js bestand wanneer een gebruiker pr
 
 ![app.post-login](https://user-images.githubusercontent.com/26922676/161555754-b4f91480-4e84-4a8b-aeb0-818043da7658.png)
 
-Bij een succesvolle login wordt de gebruiker doorgestuurd naar de profielpagina, bij een niet succesvolle login blijft de gebruiker echter op de login pagina.
+Bij een succesvolle login wordt de gebruiker doorgestuurd naar de profielpagina, bij een niet succesvolle login blijft de gebruiker echter op de login pagina. Met de "failureflash" kunnen we een flash bericht doorgeven met bijvoorbeeld een foutmelding. Deze staat hier geactiveerd, maar we maken er op dit moment geen gebruik van omdat we met een andere manier van error handling hebben geëxperimenteerd.
 
 
 ### Extra functionaliteiten passport
